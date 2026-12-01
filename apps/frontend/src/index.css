@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+:root { --accent: #c2410c; } /* overwritten by site.accent in portfolio.json */
+
+@theme inline {
+  --color-accent: var(--accent);
+  --color-paper: #eef2f6;
+  --color-ink: #0e1b2c;
+  --color-muted: #51607a;
+  --color-rule: #cdd6e2;
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Bricolage Grotesque", "IBM Plex Sans", ui-sans-serif, sans-serif;
+}
+
+html { background: #eef2f6; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+
+@keyframes topology-flow {
+  to { stroke-dashoffset: -6; } /* equals the dash pattern length: 1.5 + 4.5 */
+}
+
+.topology-flow {
+  animation: topology-flow 3s linear infinite;
+}
+
+.topology-flow-fast {
+  animation: topology-flow 1.2s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .topology-flow,
+  .topology-flow-fast {
+    animation: none;
+  }
+}

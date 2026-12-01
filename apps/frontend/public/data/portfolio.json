@@ -1,0 +1,200 @@
+{
+  "site": {
+    "title": "Network Administrator",
+    "brand": "Allen iska",
+    "logo": "Network",
+    "accent": "#c2410c",
+    "footer": "© 2026 Your Name. Built with React, Tailwind CSS and Express."
+  },
+  "profile": {
+    "name": "Allen Aluad",
+    "role": "Network Administrator (entry level)",
+    "status": "Open to entry-level network administrator roles",
+    "summary": "Fresh BS Information Technology graduate with hands-on lab experience in switching, routing, Windows Server and troubleshooting. I like networks that are documented, monitored and quietly reliable.",
+    "links": [
+      { "icon": "Github", "label": "GitHub", "url": "https://github.com/ISK4LEMBANG" },
+      { "icon": "Linkedin", "label": "LinkedIn", "url": "https://www.linkedin.com/in/allen-aluad-3a38413b8/" },
+      { "icon": "Mail", "label": "Email", "url": "mailto:aluadallen48@gmail.com" },
+      { "icon": "FileText", "label": "Resume", "url": "files/RESUME_NETWORKING.pdf" }
+    ]
+  },
+
+  "topology": {
+    "nodes": [
+      { "id": "isp", "label": "Internet", "x": 50, "y": 8 },
+      { "id": "fw", "label": "Firewall", "x": 50, "y": 22 },
+      { "id": "core", "label": "Core switch", "x": 50, "y": 36 },
+      { "id": "srv", "label": "Servers", "x": 18, "y": 50 },
+      { "id": "sw", "label": "Access switch", "x": 50, "y": 50 },
+      { "id": "ap", "label": "Wi-Fi AP", "x": 80, "y": 50 },
+      { "id": "lab", "label": "Lab PCs", "x": 32, "y": 64 },
+      { "id": "office", "label": "Office PCs", "x": 66, "y": 64 }
+    ],
+    "links": [
+      { "from": "isp", "to": "fw", "hot": true },
+      { "from": "fw", "to": "core", "hot": true },
+      { "from": "core", "to": "srv" },
+      { "from": "core", "to": "sw", "hot": true },
+      { "from": "core", "to": "ap" },
+      { "from": "sw", "to": "lab" },
+      { "from": "sw", "to": "office" }
+    ]
+  },
+
+  "stats": [
+    { "icon": "FlaskConical", "value": "25+", "label": "Packet Tracer and GNS3 labs" },
+    { "icon": "Network", "value": "12", "label": "VLANs in my home lab" },
+    { "icon": "Server", "value": "3", "label": "Virtual servers built" },
+    { "icon": "Award", "value": "2", "label": "Certifications in progress" }
+  ],
+
+  "skills": {
+    "title": "Skills",
+    "icon": "Cpu",
+    "items": [
+      { "icon": "Router", "title": "Switching and routing", "tags": ["VLANs", "Trunking", "STP", "EtherChannel", "Inter-VLAN routing", "Static routing", "OSPF"] },
+      { "icon": "Network", "title": "Addressing and services", "tags": ["IPv4", "Subnetting", "DHCP", "DNS", "NAT", "NTP"] },
+      { "icon": "Server", "title": "Servers", "tags": ["Windows Server", "Active Directory", "Group Policy", "Ubuntu Server", "PowerShell", "Bash"] },
+      { "icon": "ShieldCheck", "title": "Security basics", "tags": ["ACLs", "Port security", "Firewall rules", "Site-to-site VPN", "SSH hardening"] },
+      { "icon": "Activity", "title": "Troubleshooting and monitoring", "tags": ["ping and traceroute", "Wireshark", "Syslog", "SNMP", "Zabbix"] },
+      { "icon": "Wrench", "title": "Tools", "tags": ["Cisco Packet Tracer", "GNS3", "VirtualBox", "draw.io", "Git"] }
+    ]
+  },
+
+  "projects": {
+    "title": "Projects",
+    "icon": "Layers",
+    "items": [
+      {
+        "icon": "Building2",
+        "title": "Campus network design (capstone)",
+        "description": "Designed a three-building campus network with a VLAN per department, redundant uplinks and a documented IP plan. Tested it in Packet Tracer and wrote the configuration guide.",
+        "tags": ["Packet Tracer", "VLAN", "OSPF", "DHCP"],
+        "link": "https://github.com/yourname/campus-network",
+        "linkLabel": "View configs on GitHub"
+      },
+      {
+        "icon": "Server",
+        "title": "Home lab: Active Directory, DHCP and DNS",
+        "description": "Built a Windows Server domain in VirtualBox with AD, DHCP, DNS and Group Policy, joined client machines, and wrote the steps for onboarding a new user.",
+        "tags": ["Windows Server", "Active Directory", "GPO"]
+      },
+      {
+        "icon": "Search",
+        "title": "Troubleshooting with Wireshark",
+        "description": "Recreated common faults (wrong gateway, DHCP failure, duplicate IP) and documented how to spot each one in a packet capture.",
+        "tags": ["Wireshark", "DHCP", "ARP", "DNS"],
+        "link": "https://github.com/yourname/wireshark-notes",
+        "linkLabel": "Read the notes"
+      },
+      {
+        "icon": "Activity",
+        "title": "Network monitoring with Zabbix",
+        "description": "Monitored switches and servers over SNMP and set alerts for interface-down events and high CPU.",
+        "tags": ["Zabbix", "SNMP", "Linux"]
+      }
+    ]
+  },
+
+  "education": {
+    "title": "Education",
+    "icon": "GraduationCap",
+    "items": [
+      {
+        "role": "Bachelor of Science in Information Technology",
+        "company": "Your University",
+        "period": "2022 to 2026",
+        "points": [
+          "Networking track: routing and switching, network security and server administration.",
+          "Capstone: campus network design and documentation.",
+          "Coursework: Computer Networks, Operating Systems, Cybersecurity Fundamentals."
+        ]
+      }
+    ]
+  },
+
+
+
+"certifications": {
+  "title": "Certifications",
+  "icon": "Award",
+  "items": [
+
+    {
+      "icon": "Award",
+      "name": "CCNA",
+      "issuer": "Cisco",
+      "year": "2025",
+      "image": "certificates/img/ccna.png"
+    },
+
+    { "icon": "BadgeCheck",
+      "name": "Network+",
+      "issuer": "CompTIA",
+      "year": "in progress",
+      "image": "certificates/img/ccna.png"
+    },
+
+    { "icon": "BadgeCheck",
+      "name": "Networking Basics and Switching (course)",
+      "issuer": "Cisco Networking Academy",
+      "year": "2025",
+      "image": "certificates/img/ccna.png"
+    },
+
+    { "icon": "BadgeCheck",
+      "name": "CCNAv7: Introduction to Networks (course)",
+      "issuer": "Cisco Networking Academy",
+      "year": "2025",
+      "image": "certificates/pdf/ccna-itn.pdf"
+    },
+
+    { "icon": "BadgeCheck",
+      "name": "CCNAv7: Enterprise Networking, Security, and Automation (course)",
+      "issuer": "Cisco Networking Academy",
+      "year": "2025",
+      "image": "certificates/pdf/ccna-ensa.pdf"
+    }
+  ]
+},
+
+
+  "experience": {
+    "title": "Training and experience",
+    "icon": "Briefcase",
+    "items": [
+      {
+        "role": "Network Intern (OJT)",
+        "company": "Company or school name",
+        "period": "2026, 300 hours",
+        "points": [
+          "Helped with cabling, patching and labeling in the server room.",
+          "Worked connectivity tickets: DHCP, DNS and switch port issues.",
+          "Documented the office network layout and IP addressing plan."
+        ]
+      }
+    ]
+  },
+
+
+    "contact": {
+      "title": "Contact",
+      "icon": "Mail",
+      "text": "I am looking for an entry-level network administrator or IT support role where I can keep learning on real infrastructure. Email is the fastest way to reach me.",
+      "button": "Send an email",
+      "buttonIcon": "Send",
+      "url": "https://mail.google.com/mail/?view=cm&fs=1&to=aluadallen48@gmail.com&su=Inquiry",
+      "extraLinks": [
+        {
+          "label": "Facebook",
+          "url": "https://www.facebook.com/allen.aluad.710",
+          "icon": "Facebook"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/iskalembang865",
+          "icon": "Instagram"
+        }
+      ]
+    }
+}
